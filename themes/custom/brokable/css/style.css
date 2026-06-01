@@ -1,0 +1,201 @@
+/**
+ * If using a CSS pre-processor, tell it to overwrite this file. If not, place
+ * your custom CSS modifications here.
+ */
+
+ .logo img {
+    max-width: 100%;
+ }
+
+ #block-brokableprincipal ul.menu {
+     display: flex;
+     text-transform: uppercase;
+     font-family: "Quicksand", sans-serif;
+     text-transform: uppercase;
+     padding: 1.125rem 1.5625rem 1.125rem 1.5625rem;
+ }
+
+ #block-brokableprincipal ul.menu>li {
+     background: transparent;
+     color: var(--blanco);
+     border: none;
+ }
+
+ #block-brokableprincipal ul.menu>li:hover {
+     background-color: var(--azul);
+     color: var(--blanco);
+ }
+
+ #block-brokableprincipal ul.menu>li a {
+     color: inherit;
+     background: inherit;
+ }
+
+ #block-brokableprincipal ul.menu>li .dropdown-menu li {
+     color: var(--negro);
+ }
+
+ #block-brokableprincipal ul.menu>li .dropdown-menu li:hover {
+     background: var(--azul);
+     color: var(--blanco);
+ }
+
+ [href="#cables"]+.dropdown-menu .first.last {
+     display: none;
+ }
+
+ .menu_cables a {
+     color: initial !important;
+ }
+
+ .menu_cables .seleccion_de_vista_menu_cables {
+     transition: 0.3s;
+     font-size: 1em;
+     font-weight: 600;
+     padding: 8px;
+     cursor: pointer;
+ }
+
+ .expanded.dropdown .dropdown-menu {
+     display: none;
+ }
+
+ .expanded.dropdown:hover .dropdown-menu {
+     display: flex;
+     flex-wrap: wrap;
+ }
+
+ .vista_menu_cables .view-content {
+     display: flex;
+     flex-wrap: wrap;
+ }
+
+.menu_cables__cable:hover {
+    background: var(--azul);
+    color: var(--blanco);
+}
+
+
+.menu_cables__cable {
+    font-size: 14px !important;
+    text-transform: none !important;
+}
+
+.menu_cables__cable:hover a {
+    color: inherit !important;
+}
+
+.menu_cables__cable {
+    display: flex;
+    flex-wrap: wrap;
+    width: 100%;
+}
+
+.menu_cables__icono,
+.menu_cables__nombre {
+    width: auto;
+    padding: 4px;
+}
+
+.vista_menu_cables {
+    width: 600px;
+    padding: 16px;
+}
+
+.vista_menu_cables {
+    width: 600px;
+}
+
+.container.menu_cables {
+    width: auto;
+    padding: 8px;
+}
+
+.container.menu_cables>.row {
+    margin: 0;
+}
+
+.vista_menu_cables .view-content>div {
+    width: calc(100% / 3);
+}
+
+.menu_cables__nombre,
+.menu_cables__nombre a {
+    width: calc(100% - 28px);
+    word-break: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.vista_menu_cables {
+    width: 600px;
+}
+
+.container.menu_cables {
+    width: auto;
+    padding: 8px;
+}
+
+.container.menu_cables>.row {
+    margin: 0;
+}
+
+.vista_menu_cables .view-content>div {
+    width: calc(100% / 3);
+}
+
+.menu_cables__nombre,
+.menu_cables__nombre a {
+    width: calc(100% - 28px);
+    word-break: break-word;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.seleccion_de_vista_menu_cables,
+.seleccion_de_vista_menu_cables a {
+    color: var(--negro);
+    font-weight: 700;
+    text-transform: none;
+}
+
+ul.menu.menu--conectividad.nav {
+    display: flex;
+    justify-content: flex-end;
+    font-size: 32px;
+}
+
+ ul.menu.menu--conectividad.nav a.active-trail.is-active {
+     border-bottom: solid 3px var(--azul);
+ }
+ 
+ @media (max-width: 990px) {
+    ul.menu.menu--conectividad.nav {
+        flex-wrap: wrap;
+        font-size: 16px;
+    }
+
+    ul.menu.menu--conectividad.nav li,
+    ul.menu.menu--conectividad.nav li a {
+        flex: 100%;
+        text-align: center;
+        padding: 4px;
+    }
+
+    ul.menu.menu--conectividad.nav a.active-trail.is-active {
+        background: var(--blanco);
+    }
+}
+
+@media (max-width: 990px) {
+    .category-container,
+    .view-categorias-ensambles .category-trigger, .view-categorias-conectores .category-trigger{
+        width: 100%;
+    }
+}
+
+.page-node-type-noticias-y-opinion ul.row.tab_index_list {
+    display: flex;
+}

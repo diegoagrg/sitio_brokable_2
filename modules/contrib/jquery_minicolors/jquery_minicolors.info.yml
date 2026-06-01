@@ -1,0 +1,10 @@
+name: jQuery MiniColors
+type: module
+description: Provide a text field widget for using jQuery MiniColors Library
+core_version_requirement: '^9 || ^10 || ^11'
+package: Field
+
+# Information added by Drupal.org packaging script on 2025-06-10
+version: '2.1.1'
+project: 'jquery_minicolors'
+datestamp: 1749567453

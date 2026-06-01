@@ -1,11 +1,6 @@
 name: 'Experimental test'
 type: theme
 description: 'Experimental test theme.'
-# version: VERSION
+version: VERSION
 base theme: false
 lifecycle: experimental
-
-# Information added by Drupal.org packaging script on 2026-05-28
-version: '11.3.11'
-project: 'drupal'
-datestamp: 1779974250

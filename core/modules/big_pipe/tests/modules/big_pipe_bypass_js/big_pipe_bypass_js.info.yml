@@ -2,9 +2,4 @@ name: 'BigPipe bypass JS'
 type: module
 description: 'Prevents the loading of Big Pipe JavaScript. Used for testing preview templates.'
 package: Testing
-# version: VERSION
-
-# Information added by Drupal.org packaging script on 2026-05-28
-version: '11.3.11'
-project: 'drupal'
-datestamp: 1779974250
+version: VERSION
