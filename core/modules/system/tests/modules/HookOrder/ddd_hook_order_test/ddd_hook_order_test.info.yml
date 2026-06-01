@@ -1,0 +1,11 @@
+name: DDD Hook order test
+type: module
+description: 'Test module used to test hook ordering.'
+package: Testing
+# version: VERSION
+core_version_requirement: '*'
+
+# Information added by Drupal.org packaging script on 2026-05-28
+version: '11.3.11'
+project: 'drupal'
+datestamp: 1779974250

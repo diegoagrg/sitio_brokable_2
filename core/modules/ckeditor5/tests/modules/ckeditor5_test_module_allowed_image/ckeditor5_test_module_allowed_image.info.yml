@@ -1,0 +1,11 @@
+name: CKEditor 5 Module Allowed Image
+type: module
+description: Alters the allowed image types.
+package: Testing
+dependencies:
+  - drupal:ckeditor5
+
+# Information added by Drupal.org packaging script on 2026-05-28
+version: '11.3.11'
+project: 'drupal'
+datestamp: 1779974250

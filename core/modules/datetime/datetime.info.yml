@@ -1,0 +1,12 @@
+name: Datetime
+type: module
+description: 'Defines field types for storing dates and times.'
+package: Field types
+# version: VERSION
+dependencies:
+  - drupal:field
+
+# Information added by Drupal.org packaging script on 2026-05-28
+version: '11.3.11'
+project: 'drupal'
+datestamp: 1779974250
