@@ -3,7 +3,7 @@
         'name' => 'drupal/legacy-project',
         'pretty_version' => 'dev-main',
         'version' => 'dev-main',
-        'reference' => '887a88a91e794131d064615bf881efd19f361a8a',
+        'reference' => 'edc705ea418323fee13c9c5fe2f298cd8cc8559f',
         'type' => 'project',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -29,9 +29,9 @@
             'dev_requirement' => false,
         ),
         'composer/installers' => array(
-            'pretty_version' => 'v1.12.0',
-            'version' => '1.12.0.0',
-            'reference' => 'd20a64ed3c94748397ff5973488761b22f6d3f19',
+            'pretty_version' => 'v2.3.0',
+            'version' => '2.3.0.0',
+            'reference' => '12fb2dfe5e16183de69e784a7b84046c43d97e8e',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/./installers',
             'aliases' => array(),
@@ -407,8 +407,8 @@
             ),
         ),
         'drupal/core-recipe-unpack' => array(
-            'pretty_version' => '11.3.11',
-            'version' => '11.3.11.0',
+            'pretty_version' => '11.3.10',
+            'version' => '11.3.10.0',
             'reference' => 'bcd7f0416d6197f684bb4f2e52374821e937fb64',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/../drupal/core-recipe-unpack',
@@ -455,9 +455,9 @@
             ),
         ),
         'drupal/core-vendor-hardening' => array(
-            'pretty_version' => '11.3.11',
-            'version' => '11.3.11.0',
-            'reference' => '1ec96b3ba92c11b04b9650d832cb7c9b0cc058e1',
+            'pretty_version' => '10.6.10',
+            'version' => '10.6.10.0',
+            'reference' => '0ded64f65ef468e19823ed1917852fed8b2f0895',
             'type' => 'composer-plugin',
             'install_path' => __DIR__ . '/../drupal/core-vendor-hardening',
             'aliases' => array(),
@@ -625,7 +625,7 @@
         'drupal/legacy-project' => array(
             'pretty_version' => 'dev-main',
             'version' => 'dev-main',
-            'reference' => '887a88a91e794131d064615bf881efd19f361a8a',
+            'reference' => 'edc705ea418323fee13c9c5fe2f298cd8cc8559f',
             'type' => 'project',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -1045,8 +1045,8 @@
         'psr/container-implementation' => array(
             'dev_requirement' => false,
             'provided' => array(
-                0 => '1.1|2.0',
-                1 => '^1.0',
+                0 => '^1.0',
+                1 => '1.1|2.0',
             ),
         ),
         'psr/event-dispatcher' => array(
@@ -1142,12 +1142,6 @@
             'aliases' => array(),
             'dev_requirement' => false,
         ),
-        'roundcube/plugin-installer' => array(
-            'dev_requirement' => false,
-            'replaced' => array(
-                0 => '*',
-            ),
-        ),
         'rsky/pear-core-min' => array(
             'dev_requirement' => false,
             'replaced' => array(
@@ -1162,12 +1156,6 @@
             'install_path' => __DIR__ . '/../sebastian/diff',
             'aliases' => array(),
             'dev_requirement' => false,
-        ),
-        'shama/baton' => array(
-            'dev_requirement' => false,
-            'replaced' => array(
-                0 => '*',
-            ),
         ),
         'symfony/console' => array(
             'pretty_version' => 'v6.4.41',
