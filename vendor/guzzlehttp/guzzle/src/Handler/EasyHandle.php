@@ -68,8 +68,6 @@ final class EasyHandle
      */
     public function createResponse(): void
     {
-        $this->response = null;
-
         [$ver, $status, $reason, $headers] = HeaderProcessor::parseHeaders($this->headers);
 
         $normalizedKeys = Utils::normalizeHeaderKeys($headers);
@@ -82,7 +80,7 @@ final class EasyHandle
 
                 $bodyLength = (int) $this->sink->getSize();
                 if ($bodyLength) {
-                    $headers[$normalizedKeys['content-length']] = [(string) $bodyLength];
+                    $headers[$normalizedKeys['content-length']] = $bodyLength;
                 } else {
                     unset($headers[$normalizedKeys['content-length']]);
                 }

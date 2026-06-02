@@ -2,12 +2,5 @@ name: Ban
 type: module
 description: 'Allows banning visits from specific IP addresses.'
 package: Core
-lifecycle: deprecated
-lifecycle_link: https://www.drupal.org/node/3223395#s-ban
-# version: VERSION
+version: VERSION
 configure: ban.admin_page
-
-# Information added by Drupal.org packaging script on 2026-05-28
-version: '11.3.11'
-project: 'drupal'
-datestamp: 1779974250

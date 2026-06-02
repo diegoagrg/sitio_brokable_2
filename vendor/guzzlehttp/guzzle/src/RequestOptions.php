@@ -263,7 +263,7 @@ final class RequestOptions
     public const READ_TIMEOUT = 'read_timeout';
 
     /**
-     * version: (string|float) Specifies the HTTP protocol version to attempt to use.
+     * version: (float) Specifies the HTTP protocol version to attempt to use.
      */
     public const VERSION = 'version';
 

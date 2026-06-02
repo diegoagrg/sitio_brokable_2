@@ -7,14 +7,12 @@ namespace Drupal\Tests\system\Functional\UpdateSystem;
 use Drupal\Core\Url;
 use Drupal\Tests\BrowserTestBase;
 use Drupal\Tests\RequirementsPageTrait;
-use PHPUnit\Framework\Attributes\Group;
-use PHPUnit\Framework\Attributes\RunTestsInSeparateProcesses;
 
 /**
  * Tests that update hooks are properly run.
+ *
+ * @group Update
  */
-#[Group('Update')]
-#[RunTestsInSeparateProcesses]
 class EquivalentUpdateTest extends BrowserTestBase {
 
   use RequirementsPageTrait;
@@ -58,7 +56,7 @@ class EquivalentUpdateTest extends BrowserTestBase {
   /**
    * Tests that update hooks are properly run.
    */
-  public function testUpdateHooks(): void {
+  public function testUpdateHooks() {
     /** @var \Drupal\Core\Update\UpdateHookRegistry $update_registry */
     $update_registry = \Drupal::service('update.update_hook_registry');
     $this->drupalLogin($this->user);
@@ -106,6 +104,7 @@ class EquivalentUpdateTest extends BrowserTestBase {
     \Drupal::state()->set('equivalent_update_test_update_100101', FALSE);
 
     $this->drupalGet($this->updateUrl, ['external' => TRUE]);
+    $this->updateRequirementsProblem();
     $this->assertSession()->pageTextContains('The version of the Equivalent Update test module that you are attempting to update to is missing update 100101 (which was marked as an equivalent by 100002). Update to at least Drupal Core 11.1.0.');
 
     \Drupal::state()->set('equivalent_update_test_update_100101', TRUE);
@@ -157,6 +156,7 @@ class EquivalentUpdateTest extends BrowserTestBase {
     \Drupal::state()->set('equivalent_update_test_update_100400', FALSE);
     \Drupal::state()->set('equivalent_update_test_update_100401', TRUE);
     $this->drupalGet($this->updateUrl, ['external' => TRUE]);
+    $this->updateRequirementsProblem();
     $this->assertSession()->pageTextContains('The version of the Equivalent Update test module that you are attempting to update to is missing update 100402 (which was marked as an equivalent by 100400). Update to at least Drupal Core 11.2.0.');
 
     \Drupal::state()->set('equivalent_update_test_update_100400', TRUE);
@@ -171,6 +171,7 @@ class EquivalentUpdateTest extends BrowserTestBase {
     \Drupal::state()->set('equivalent_update_test_update_100400', FALSE);
     \Drupal::state()->set('equivalent_update_test_update_100401', FALSE);
     $this->drupalGet($this->updateUrl, ['external' => TRUE]);
+    $this->updateRequirementsProblem();
     $this->assertSession()->pageTextContains('The version of the Equivalent Update test module that you are attempting to update to is missing update 100402 (which was marked as an equivalent by 100401). Update to at least Drupal Core 11.2.0.');
 
     \Drupal::state()->set('equivalent_update_test_update_100402', TRUE);
@@ -201,7 +202,7 @@ class EquivalentUpdateTest extends BrowserTestBase {
   /**
    * Tests that module uninstall removes skipped update information.
    */
-  public function testModuleUninstall(): void {
+  public function testModuleUninstall() {
     /** @var \Drupal\Core\Update\UpdateHookRegistry $update_registry */
     $update_registry = \Drupal::service('update.update_hook_registry');
 

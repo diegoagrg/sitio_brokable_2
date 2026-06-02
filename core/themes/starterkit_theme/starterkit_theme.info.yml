@@ -2,7 +2,7 @@ name: Starterkit theme
 type: theme
 'base theme': stable9
 hidden: true
-# version: VERSION
+version: VERSION
 libraries:
   - starterkit_theme/base
   - starterkit_theme/messages
@@ -16,14 +16,5 @@ libraries-extend:
     - starterkit_theme/dialog
   file/drupal.file:
     - starterkit_theme/file
-  core/drupal.item-list:
-    - starterkit_theme/item-list
   core/drupal.progress:
     - starterkit_theme/progress
-  core/drupal.tablesort:
-    - starterkit_theme/drupal.tablesort
-
-# Information added by Drupal.org packaging script on 2026-05-28
-version: '11.3.11'
-project: 'drupal'
-datestamp: 1779974249
