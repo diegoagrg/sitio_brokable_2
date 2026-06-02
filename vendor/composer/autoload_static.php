@@ -4,7 +4,7 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInit52570b8f900f736e436d8656a0ff9e41
+class ComposerStaticInit3ffe9ff26cb3af9d2cec7be43f39d365
 {
     public static $files = array (
         '6e3fae29631ef280660b3cdad06f25a8' => __DIR__ . '/..' . '/symfony/deprecation-contracts/function.php',
@@ -80,6 +80,7 @@ class ComposerStaticInit52570b8f900f736e436d8656a0ff9e41
             'Psr\\Container\\' => 14,
             'PhpTuf\\ComposerStager\\' => 22,
             'Peast\\' => 6,
+            'PHPMailer\\PHPMailer\\' => 20,
         ),
         'M' => 
         array (
@@ -255,8 +256,8 @@ class ComposerStaticInit52570b8f900f736e436d8656a0ff9e41
         ),
         'Psr\\Http\\Message\\' => 
         array (
-            0 => __DIR__ . '/..' . '/psr/http-message/src',
-            1 => __DIR__ . '/..' . '/psr/http-factory/src',
+            0 => __DIR__ . '/..' . '/psr/http-factory/src',
+            1 => __DIR__ . '/..' . '/psr/http-message/src',
         ),
         'Psr\\Http\\Client\\' => 
         array (
@@ -277,6 +278,10 @@ class ComposerStaticInit52570b8f900f736e436d8656a0ff9e41
         'Peast\\' => 
         array (
             0 => __DIR__ . '/..' . '/mck89/peast/lib/Peast',
+        ),
+        'PHPMailer\\PHPMailer\\' => 
+        array (
+            0 => __DIR__ . '/..' . '/phpmailer/phpmailer/src',
         ),
         'Masterminds\\' => 
         array (
@@ -446,10 +451,10 @@ class ComposerStaticInit52570b8f900f736e436d8656a0ff9e41
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit52570b8f900f736e436d8656a0ff9e41::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit52570b8f900f736e436d8656a0ff9e41::$prefixDirsPsr4;
-            $loader->prefixesPsr0 = ComposerStaticInit52570b8f900f736e436d8656a0ff9e41::$prefixesPsr0;
-            $loader->classMap = ComposerStaticInit52570b8f900f736e436d8656a0ff9e41::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit3ffe9ff26cb3af9d2cec7be43f39d365::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit3ffe9ff26cb3af9d2cec7be43f39d365::$prefixDirsPsr4;
+            $loader->prefixesPsr0 = ComposerStaticInit3ffe9ff26cb3af9d2cec7be43f39d365::$prefixesPsr0;
+            $loader->classMap = ComposerStaticInit3ffe9ff26cb3af9d2cec7be43f39d365::$classMap;
 
         }, null, ClassLoader::class);
     }
